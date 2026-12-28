@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Deoxys N</title>
+<meta name="claude:search" content="Web del canal de YouTube Deoxys N, con vídeos, programas gratis, extensiones y herramientas web. Tiene pestañas de Inicio, Juegos, Vídeos con buscador, Proyectos y FAQ, en español e inglés, sobre un cielo espacial azul de estilo anime con estrellas fugaces.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Creador de contenido en YouTube y aficionado a crear programas que sean útiles.">
+<meta name="theme-color" content="#040a2b">
+<meta property="og:title" content="Deoxys N">
+<meta property="og:description" content="Creador de contenido en YouTube y aficionado a crear programas que sean útiles.">
+<meta property="og:image" content="https://deoxysn.github.io/img/compartir.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="cielo" aria-hidden="true"></canvas><canvas id="fugaces" aria-hidden="true"></canvas>
+<header class="banner"><picture>
+<source media="(max-width:600px)" srcset="img/banner-movil.webp" width="1160" height="422">
+<source media="(max-width:1000px)" srcset="img/banner-tablet.webp" width="1392" height="318">
+<img src="img/banner-pc.webp" width="1920" height="318" alt="Banner de Deoxys N: guías, gameplays y edits"></picture></header>
+<div class="barra"><div class="ancho">
+<nav aria-label="Secciones"><a href="#inicio" data-t="inicio"></a><a href="#juegos" data-t="juegos"></a><a href="#videos" data-t="videos"></a><a href="#proyectos" data-t="proyectos"></a><a href="#actualizaciones" data-t="actualizaciones"></a><a href="#faq" data-t="faq"></a></nav>
+<div class="idiomas enbarra" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" lang="es" aria-label="ES, español">ES <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#c60b1e" d="M0 0h30v20H0z"/><path fill="#ffc400" d="M0 5h30v10H0z"/><path fill="#ad1519" d="M7 7.5h4v3.5a2 2 0 0 1-4 0z"/></svg></button><button type="button" data-l="en" lang="en" aria-label="EN, English">EN <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.6" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg></button></div>
+<button class="sug enbarra" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/></svg><span data-t="sugerencias"></span></button>
+<div class="acciones">
+<a class="yt" data-u="suscribirse"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span data-t="suscribirse"></span></a>
+<a class="dc" data-u="discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg><span>Discord</span></a>
+<a class="do" data-u="donar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.6a4.9 4.9 0 0 1 7-6.9l.8.8.8-.8a4.9 4.9 0 0 1 7 6.9z"/></svg><span data-t="donar"></span></a>
+</div></div></div>
+<div class="suelto"><div class="idiomas" role="group" aria-label="Idioma / Language"><button type="button" data-l="es" lang="es" aria-label="ES, español">ES <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#c60b1e" d="M0 0h30v20H0z"/><path fill="#ffc400" d="M0 5h30v10H0z"/><path fill="#ad1519" d="M7 7.5h4v3.5a2 2 0 0 1-4 0z"/></svg></button><button type="button" data-l="en" lang="en" aria-label="EN, English">EN <svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#012169" d="M0 0h30v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 30 20M30 0 0 20"/><path stroke="#c8102e" stroke-width="1.6" d="m0 0 30 20M30 0 0 20"/><path stroke="#fff" stroke-width="6.6" d="M15 0v20M0 10h30"/><path stroke="#c8102e" stroke-width="4" d="M15 0v20M0 10h30"/></svg></button></div><button class="sug" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12h-9l-5 4v-4H4z"/></svg><span data-t="sugerencias"></span></button></div>
+<main class="ancho">
+<section id="v-inicio">
+<div class="hola"><img src="img/logo.webp" width="400" height="400" alt="Logo de Deoxys N"><div><h1>Deoxys N</h1><p data-t="lema"></p></div></div>
+<h2 data-t="ultimo"></h2><div id="ultimos"></div>
+<p class="mas"><a data-u="canal" data-t="todos"></a></p>
+<div class="cab"><h2 data-t="destacados"></h2><a href="#proyectos" data-t="verproy"></a></div>
+<div class="rejilla" id="destacados"></div>
+</section>
+<section id="v-juegos" hidden>
+<h1 data-t="juegos"></h1><p class="intro" data-t="introjuegos"></p><div id="juegos"></div>
+</section>
+<section id="v-videos" hidden>
+<h1 data-t="titulovideos"></h1><p class="intro" data-t="introvideos"></p>
+<input id="buscar" type="search" autocomplete="off" enterkeyhint="search">
+<div class="filtros" id="fjuego" role="group"></div><div class="filtros junto" id="ftipo" role="group"></div>
+<p id="cuantos" role="status"></p><div id="hallados"></div>
+<p class="mas"><button id="masv" type="button" data-t="vermas"></button> <a id="enyt" target="_blank" rel="noopener"></a></p>
+</section>
+<section id="v-proyectos" hidden>
+<h1 data-t="proyectos"></h1><p class="intro" data-t="introproy"></p>
+<div class="filtros" id="filtros"></div><div class="rejilla" id="lista"></div>
+</section>
+<section id="v-actualizaciones" hidden>
+<h1 data-t="actualizaciones"></h1><p class="intro" data-t="introact"></p><ol id="cambios"></ol>
+</section>
+<section id="v-contadores" hidden>
+<h1 data-t="contadores"></h1>
+<div class="totales"><div><b id="tv">–</b><span data-t="visitas"></span></div><div><b id="td">–</b><span data-t="descargas"></span></div></div>
+<div class="dos iguales"><div><h2 data-t="vporpes"></h2><p id="vnota" class="nota"></p><div id="rvisitas"></div>
+<div id="visitas" hidden><p id="autor" role="status"></p><button id="autorb" type="button"></button> <a id="panel" target="_blank" rel="noopener" data-t="verpanel"></a></div></div>
+<div><h2 data-t="dporpro"></h2><p id="dnota" class="nota"></p><div id="resumen"></div></div></div>
+</section>
+<section id="v-faq" hidden>
+<h1 data-t="titulofaq"></h1><p class="intro" data-t="introayuda"></p>
+<div class="dos"><div id="preguntas"></div><aside><h2 data-t="contacto"></h2><p data-t="contacto1"></p>
+<ul><li><a data-u="discord" data-t="cdiscord"></a></li><li><a data-u="canal" data-t="cvideo"></a></li><li><a id="correo"></a></li></ul><p data-t="contacto2"></p></aside></div>
+</section>
+</main>
+<footer class="ancho"><button id="anim" type="button"></button><p data-t="pie"></p></footer>
+<dialog id="buzon" aria-labelledby="tbuzon"><form method="dialog"><h2 id="tbuzon" data-t="tbuzon"></h2>
+<label for="btipo" data-t="btipo"></label><select id="btipo"><option value="idea" data-t="bidea"></option><option value="fallo" data-t="bfallo"></option><option value="video" data-t="bvideo"></option><option value="otro" data-t="botro"></option></select>
+<label for="btexto" data-t="btexto"></label><textarea id="btexto" rows="5" maxlength="1500" aria-describedby="baviso"></textarea><p id="baviso" role="status"></p>
+<div class="bots"><a id="bcorreo" class="boton" data-t="bcorreo"></a><button id="bdiscord" type="button" data-t="bdiscord"></button><button id="bcerrar" type="button" data-t="bcerrar"></button></div>
+<p class="nota" id="bnota"></p></form></dialog>
+<dialog id="visor"><button id="cerrar" type="button"></button><div id="marco"></div></dialog>
+<script src="datos.js"></script><script src="cielo.js"></script><script src="app.js"></script>
+</body></html>

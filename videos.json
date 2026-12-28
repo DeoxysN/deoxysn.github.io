@@ -1,0 +1,76 @@
+{
+ "ultimos": [
+  {
+   "id": "KUbQ7cEf9KE",
+   "es": "[ELSWORD EU] Noticias/Eventos de Enero (2027)📰 | Elsword EU Predict",
+   "en": "[ELSWORD EU] January News/Events (2027)📰 | Elsword EU Predict",
+   "fecha": "",
+   "directo": false
+  },
+  {
+   "id": "S32vQf7yPqo",
+   "es": "Probando el juego JJK Zero Realm Front | x7 game",
+   "en": "Trying the game JJK Zero Realm Front | x7 game",
+   "fecha": "",
+   "directo": false
+  },
+  {
+   "id": "nRk4u0Er9Is",
+   "es": "[JJKPP] Edición Random☸️ | Satisfactorio",
+   "en": "[JJKPP] Random Edition☸️ | Satisfying",
+   "fecha": "",
+   "directo": false
+  },
+  {
+   "id": "jX_jSgnoYJ8",
+   "es": "[ELSWORD EU] Noticias/Eventos de Diciembre (2026)📰 | Elsword EU Predict",
+   "en": "[ELSWORD EU] December (2026) News/Events 📰 | Elsword EU Predict",
+   "fecha": "",
+   "directo": false
+  },
+  {
+   "id": "2qEOTgUzuJY",
+   "es": "[JJKPP] +90M de Puntuación vs Ill Omen \"Thunderclap\" Extremo (3 equipos)",
+   "en": "[JJKPP] +90M Score vs Ill Omen Thunderclap Extreme (3 teams)",
+   "fecha": "",
+   "directo": false
+  }
+ ],
+ "juegos": {
+  "jjkpp": {
+   "id": "QGCz6bgaqYg",
+   "es": "🔴[JJKPP] Evento de 2º aniversario! | Barrido con Yuji&Megumi, Sukuna y Hanami SP, y mucho más",
+   "en": "🔴[JJKPP] 2nd anniversary event! | Sweep with Yuji&Megumi, Sukuna and Hanami SP, and much more",
+   "fecha": "2026-12-24T20:25:55+00:00",
+   "directo": true
+  },
+  "elsword": {
+   "id": "KUbQ7cEf9KE",
+   "es": "[ELSWORD EU] Noticias/Eventos de Enero (2027)📰 | Elsword EU Predict",
+   "en": "[ELSWORD EU] January News/Events (2027)📰 | Elsword EU Predict",
+   "fecha": "2026-12-23T19:00:40+00:00",
+   "directo": false
+  },
+  "mlbb": {
+   "id": "s2c7gEeVGZk",
+   "es": "🧿 PESADILLA CON NOVARIA + FLAMESHOT (CHOU GLOBAL SE ENFADA) | MLBB Ranked Mítico Inmortal Solo Q #6",
+   "en": "🧿 NOVARIA + FLAMESHOT NIGHTMARE (GLOBAL CHOU GETS MAD) | MLBB Ranked Mythical Immortal Solo Q #6",
+   "fecha": "",
+   "directo": false
+  },
+  "pokemon": {
+   "id": "4PKD6iCsJ9I",
+   "es": "🔴Pokemon Champions con Mega Garchomp Z en dobles.",
+   "en": "🔴Pokemon Champions with Mega Garchomp Z in doubles.",
+   "fecha": "",
+   "directo": true
+  },
+  "otros": {
+   "id": "KGHfSIMdKbU",
+   "es": "🔴PokeSurvivor: Record de 7 horas con Gengar en directo",
+   "en": "🔴PokeSurvivor: 7-hour record with Gengar, live",
+   "fecha": "2026-10-17T18:16:01+00:00",
+   "directo": true
+  }
+ }
+}
