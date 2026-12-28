@@ -1,48 +1,48 @@
 {
  "ultimos": [
   {
+   "id": "9UCFGAjBt0o",
+   "es": "[JJKPP] Barrido de maldiciones verde y amarillo - Muy difícil 9/10 | Phantom Parade Global",
+   "en": "[JJKPP] Green and Yellow Cursed Spirit Sweep - Very Hard 9/10 | Phantom Parade Global",
+   "fecha": "2026-12-27T19:13:33+00:00",
+   "directo": false
+  },
+  {
    "id": "KUbQ7cEf9KE",
    "es": "[ELSWORD EU] Noticias/Eventos de Enero (2027)📰 | Elsword EU Predict",
    "en": "[ELSWORD EU] January News/Events (2027)📰 | Elsword EU Predict",
-   "fecha": "",
+   "fecha": "2026-12-23T19:00:40+00:00",
    "directo": false
   },
   {
    "id": "S32vQf7yPqo",
    "es": "Probando el juego JJK Zero Realm Front | x7 game",
    "en": "Trying the game JJK Zero Realm Front | x7 game",
-   "fecha": "",
+   "fecha": "2026-12-15T16:35:34+00:00",
    "directo": false
   },
   {
    "id": "nRk4u0Er9Is",
    "es": "[JJKPP] Edición Random☸️ | Satisfactorio",
    "en": "[JJKPP] Random Edition☸️ | Satisfying",
-   "fecha": "",
+   "fecha": "2026-12-12T20:59:30+00:00",
    "directo": false
   },
   {
    "id": "jX_jSgnoYJ8",
    "es": "[ELSWORD EU] Noticias/Eventos de Diciembre (2026)📰 | Elsword EU Predict",
    "en": "[ELSWORD EU] December (2026) News/Events 📰 | Elsword EU Predict",
-   "fecha": "",
-   "directo": false
-  },
-  {
-   "id": "2qEOTgUzuJY",
-   "es": "[JJKPP] +90M de Puntuación vs Ill Omen \"Thunderclap\" Extremo (3 equipos)",
-   "en": "[JJKPP] +90M Score vs Ill Omen Thunderclap Extreme (3 teams)",
-   "fecha": "",
+   "fecha": "2026-11-21T14:53:20+00:00",
    "directo": false
   }
  ],
  "juegos": {
   "jjkpp": {
-   "id": "QGCz6bgaqYg",
-   "es": "🔴[JJKPP] Evento de 2º aniversario! | Barrido con Yuji&Megumi, Sukuna y Hanami SP, y mucho más",
-   "en": "🔴[JJKPP] 2nd anniversary event! | Sweep with Yuji&Megumi, Sukuna and Hanami SP, and much more",
-   "fecha": "2026-12-24T20:25:55+00:00",
-   "directo": true
+   "id": "9UCFGAjBt0o",
+   "es": "[JJKPP] Barrido de maldiciones verde y amarillo - Muy difícil 9/10 | Phantom Parade Global",
+   "en": "[JJKPP] Green and Yellow Cursed Spirit Sweep - Very Hard 9/10 | Phantom Parade Global",
+   "fecha": "2026-12-27T19:13:33+00:00",
+   "directo": false
   },
   "elsword": {
    "id": "KUbQ7cEf9KE",
@@ -61,14 +61,14 @@
   "pokemon": {
    "id": "4PKD6iCsJ9I",
    "es": "🔴Pokemon Champions con Mega Garchomp Z en dobles.",
-   "en": "🔴Pokemon Champions with Mega Garchomp Z in doubles.",
-   "fecha": "",
+   "en": "🔴 Pokémon Champions featuring Mega Garchomp Z in Doubles.",
+   "fecha": "2026-09-12T20:01:25+00:00",
    "directo": true
   },
   "otros": {
    "id": "KGHfSIMdKbU",
    "es": "🔴PokeSurvivor: Record de 7 horas con Gengar en directo",
-   "en": "🔴PokeSurvivor: 7-hour record with Gengar, live",
+   "en": "🔴 PokeSurvivor: 7-hour record with Gengar on Live!",
    "fecha": "2026-10-17T18:16:01+00:00",
    "directo": true
   }
