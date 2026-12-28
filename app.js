@@ -11,14 +11,14 @@ const incrustar = /^https?:$/.test(location.protocol) && !/claude/.test(location
 
 /* Descargas de cada archivo, sumando todas las releases. Un nombre con _1 cuenta como el mismo. */
 const clave = u => u.split('/').pop().replace(/_\d+(?=\.\w+$)/, '').toLowerCase();
-/* Una app con "busca" encuentra sola su archivo en las releases, se llame como se llame. Hasta que esté subido sale «Muy pronto». */
+/* Una app con "busca" encuentra sola su archivo en las releases, se llame como se llame. Mientras tanto vale su enlace fijo. */
 const suyos = p => Object.keys(cuentas).filter(k => new RegExp(p.busca, 'i').test(k));
-const enlace = p => !p.busca ? p.enlace : cuentas ? enlaces[suyos(p)[0]] || '' : `https://github.com/${DATOS.contador.repositorio}/releases/latest`;
+const enlace = p => !p.busca ? p.enlace : cuentas && enlaces[suyos(p)[0]] || p.enlace || '';
 const cuenta = p => p.busca ? cuentas && suyos(p).length ? suyos(p).reduce((s, k) => s + cuentas[k], 0) : null : cuentas && /\/releases\//.test(p.enlace || '') ? cuentas[clave(p.enlace)] || 0 : null;
 const conteo = n => `${n.toLocaleString(L)} ${T[L][n === 1 ? 'una' : 'varias']}`;
 async function leerCuentas() {
   let g = null; try { g = JSON.parse(sessionStorage.getItem('cuentas2')); } catch {}
-  if (!g || Date.now() - g.t > 600000) {
+  if (!g || Date.now() - g.t > 120000) {
     const r = await fetch(`https://api.github.com/repos/${DATOS.contador.repositorio}/releases?per_page=100`); if (!r.ok) throw r.status;
     const c = {}, u = {}; for (const v of await r.json()) for (const a of v.assets.sort((x, y) => y.updated_at.localeCompare(x.updated_at))) { const k = clave(a.name); c[k] = (c[k] || 0) + a.download_count; u[k] = u[k] || a.browser_download_url; }
     g = { t: Date.now(), c, u }; try { sessionStorage.setItem('cuentas2', JSON.stringify(g)); } catch {}

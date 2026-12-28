@@ -53,11 +53,11 @@ const DATOS = {
     { nombre: 'DEOX recorder', tipo: 'programa', logo: 'img/logo-deox-recorder.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOXRecorder_instalador.exe',
       es: ['Graba tu pantalla sin complicaciones.', ['Ventanita flotante que no sale en el vídeo', 'Pausa y reanuda cuando quieras']],
       en: ['Record your screen without the hassle.', ['Small floating window that stays out of the video', 'Pause and resume whenever you like']] },
-    /* Apps de Android: con "busca" la web encuentra sola el .apk en deox-descargas. Hasta que esté subido pone «Muy pronto». */
-    { nombre: 'DEOX Lector', tipo: 'movil', logo: 'img/logo-deox-lector.webp', version: '', busca: 'lector.*\\.apk$',
+    /* Apps de Android: con "busca" la web encuentra sola el .apk en deox-descargas. Si aún no lo ha leído, usa "enlace". */
+    { nombre: 'DEOX Lector', tipo: 'movil', logo: 'img/logo-deox-lector.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOX-Lector.apk', busca: 'lector.*\\.apk$',
       es: ['Abre tus PDF y otros textos sin anuncios.', ['Sin esperas: lo abres y ya está', 'Tres botones: descargar, compartir y exportar']],
       en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Three buttons: download, share and export']] },
-    { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', busca: '(sleep|sue).*\\.apk$',
+    { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOX_SLEEP.apk', busca: '(sleep|sue).*\\.apk$',
       es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
       en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone', 'The app is in Spanish and appears as DEOX Sueño on your phone']] },
     { nombre: 'Pestañas Dormidas', tipo: 'extension', logo: 'img/logo-pestanas-dormidas.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/PestanasDormidas_1.zip',
