@@ -12,7 +12,7 @@ const DATOS = {
      Visitas y descargas juntas: en la dirección de la web acabada en #contadores */
   contador: { repositorio: 'DeoxysN/deox-descargas', minimo: 10 },
   /* Contador de visitas (GoatCounter). Pon aquí tu código, por ejemplo 'deoxysn'. Vacío = no cuenta. */
-  visitas: { codigo: '', dominio: 'deoxysn.github.io' },
+  visitas: { codigo: 'deoxysn', calculadora: '/calculadora', dominio: 'deoxysn.github.io' },
   catalogo: 'https://raw.githubusercontent.com/DeoxysN/deoxysn.github.io/main/catalogo.json',
   correo: 'deoxysnpruebas@gmail.com',
 
