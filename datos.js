@@ -59,7 +59,7 @@ const DATOS = {
       en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Three buttons: download, share and export']] },
     { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', busca: '(sleep|sue).*\\.apk$',
       es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
-      en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone']] },
+      en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone', 'The app is in Spanish and appears as DEOX Sueño on your phone']] },
     { nombre: 'Pestañas Dormidas', tipo: 'extension', logo: 'img/logo-pestanas-dormidas.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/PestanasDormidas_1.zip',
       es: ['Duerme las pestañas que no usas para gastar menos memoria.', ['Actúa a los 5 minutos sin usarlas', 'Hecha para Opera GX']],
       en: ['Puts unused tabs to sleep to save memory.', ['Kicks in after 5 minutes without use', 'Made for Opera GX']] },
