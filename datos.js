@@ -57,7 +57,7 @@ const DATOS = {
     { nombre: 'DEOX Lector', tipo: 'movil', logo: 'img/logo-deox-lector.webp', version: '', busca: 'lector.*\\.apk$',
       es: ['Abre tus PDF y otros textos sin anuncios.', ['Sin esperas: lo abres y ya está', 'Tres botones: descargar, compartir y exportar']],
       en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Three buttons: download, share and export']] },
-    { nombre: 'DEOX Sueño', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', busca: 'sue.*\\.apk$',
+    { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', busca: '(sleep|sue).*\\.apk$',
       es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
       en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone']] },
     { nombre: 'Pestañas Dormidas', tipo: 'extension', logo: 'img/logo-pestanas-dormidas.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/PestanasDormidas_1.zip',
@@ -71,6 +71,9 @@ const DATOS = {
   /* Pestaña Actualizaciones. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
   actualizaciones: [
+    { fecha: '2026-12-28', tipo: 'movil',
+      es: ['DEOX Lector y DEOX Sleep', ['Mis dos primeras apps para Android, gratis y sin anuncios']],
+      en: ['DEOX Lector and DEOX Sleep', ['My first two Android apps, free and with no ads']] },
     { fecha: '2026-12-28', tipo: 'programa',
       es: ['SUBOBS 1.2', ['Subtítulos también en el idioma que hablas, o en los dos a la vez', 'Se puede cambiar en pleno directo']],
       en: ['SUBOBS 1.2', ['Subtitles in the language you speak too, or in both at once', 'You can switch while you’re live']] },
