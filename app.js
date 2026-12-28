@@ -40,7 +40,7 @@ function resumen() {
 let pedidas = false;
 async function leerVisitas() {
   const c = DATOS.visitas.codigo; if (!c || pedidas) return; pedidas = true;
-  const lee = async p => { const r = await fetch(`https://${c}.goatcounter.com/counter/${encodeURIComponent(p)}.json`); if (r.status === 404) return null; if (!r.ok) throw r.status; return +String((await r.json()).count).replace(/\D/g, '') || 0; };
+  const lee = async p => { const r = await fetch(`https://${c}.goatcounter.com/counter/${encodeURIComponent(p)}.json?h=${Math.floor(Date.now() / 3600000)}`); if (r.status === 404) return null; if (!r.ok) throw r.status; return +String((await r.json()).count).replace(/\D/g, '') || 0; };
   try {
     const pes = await Promise.all(['inicio', 'juegos', 'videos', 'proyectos', 'actualizaciones', 'faq'].map(async k => [k, await lee(k === 'inicio' ? '/' : '/' + k) || 0]));
     const calc = await lee(DATOS.visitas.calculadora) || 0;      // va aparte: no se suma a las de la web
