@@ -1,5 +1,5 @@
 """Actualiza videos.json: últimos vídeos y lo último de cada juego, en español e inglés."""
-import json, re, sys, urllib.request, xml.etree.ElementTree as ET
+import json, os, re, sys, time, urllib.request, xml.etree.ElementTree as ET
 
 BASE = sys.argv[1] if len(sys.argv) > 1 else "https://www.youtube.com"
 CANAL = "qqnrSDXcR0VfuvVZOe9wgg"
@@ -9,13 +9,21 @@ JUEGOS = {"jjkpp": r"jjkpp|phantom parade", "elsword": r"elsword",
           "mlbb": r"mlbb|mobile legends", "pokemon": r"pok[eé]mon champions"}
 N = {"a": "http://www.w3.org/2005/Atom", "y": "http://www.youtube.com/xml/schemas/2015"}
 
-def bajar(ruta):
+ESPERAS = [int(x) for x in os.environ.get("ESPERAS", "20,60,180,300").split(",")]   # si YouTube no responde, se reintenta
+
+def bajar(ruta, esperas=()):
     p = urllib.request.Request(BASE + ruta, headers={"User-Agent": "Mozilla/5.0", "Cookie": "SOCS=CAI"})
-    return urllib.request.urlopen(p, timeout=30).read()
+    for s in [*esperas, None]:
+        try:
+            return urllib.request.urlopen(p, timeout=30).read()
+        except OSError as e:
+            if s is None: raise
+            print("YouTube no responde:", e, "- se reintenta en", s, "s", flush=True)
+            time.sleep(s)
 
 def feed(lista, directo=False):
     try:
-        xml = ET.fromstring(bajar("/feeds/videos.xml?playlist_id=" + lista))
+        xml = ET.fromstring(bajar("/feeds/videos.xml?playlist_id=" + lista, ESPERAS))
     except Exception as e:
         print("Aviso: no se pudo leer", lista, e)
         return []
