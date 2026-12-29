@@ -47,7 +47,7 @@ const DATOS = {
     { nombre: 'VidAssist', tipo: 'programa', logo: 'img/logo-vidassist.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/VidAssist_instalador.exe',
       es: ['Revisa tus grabaciones de OBS y saca los mejores momentos.', ['Reproduce todas las pistas de audio', 'Exporta los tramos marcados sin perder calidad']],
       en: ['Go through your OBS recordings and pull out the best moments.', ['Plays every audio track', 'Exports marked sections with no quality loss']] },
-    { nombre: 'SmartSoundStream', tipo: 'programa', logo: 'img/logo-smartsoundstream.webp', version: '', enlace: '',
+    { nombre: 'SmartSoundStream', tipo: 'programa', logo: 'img/logo-smartsoundstream.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/SmartSoundStream_instalador.exe',
       es: ['Tu música en directo, siempre al volumen justo.', ['Iguala el volumen de todas las canciones', 'Baja la música y los juegos cuando hablas']],
       en: ['Your stream music, always at the right volume.', ['Evens out the volume of every song', 'Lowers music and games while you talk']] },
     { nombre: 'DEOX recorder', tipo: 'programa', logo: 'img/logo-deox-recorder.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOXRecorder_instalador.exe',
@@ -58,8 +58,8 @@ const DATOS = {
       es: ['Abre tus PDF y otros textos sin anuncios.', ['Sin esperas: lo abres y ya está', 'Tres botones: descargar, compartir y exportar']],
       en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Three buttons: download, share and export']] },
     { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOX_SLEEP.apk', busca: '(sleep|sue).*\\.apk$',
-      es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
-      en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone', 'The app is in Spanish and appears as DEOX Sueño on your phone']] },
+      es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Detecta ronquidos, si lo activas', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
+      en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Detects snoring, if you turn it on', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone', 'The app is in Spanish and appears as DEOX Sueño on your phone']] },
     { nombre: 'Pestañas Dormidas', tipo: 'extension', logo: 'img/logo-pestanas-dormidas.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/PestanasDormidas_1.zip',
       es: ['Duerme las pestañas que no usas para gastar menos memoria.', ['Actúa a los 5 minutos sin usarlas', 'Hecha para Opera GX']],
       en: ['Puts unused tabs to sleep to save memory.', ['Kicks in after 5 minutes without use', 'Made for Opera GX']] },
@@ -71,6 +71,12 @@ const DATOS = {
   /* Pestaña Actualizaciones. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
   actualizaciones: [
+    { fecha: '2026-12-29', tipo: 'programa',
+      es: ['SmartSoundStream 1.0', ['Primera versión pública: tu música en directo, siempre al volumen justo', 'Gratis y en español e inglés']],
+      en: ['SmartSoundStream 1.0', ['First public version: your stream music, always at the right volume', 'Free, in English and Spanish']] },
+    { fecha: '2026-12-29', tipo: 'movil',
+      es: ['DEOX Sleep 1.2', ['Nueva opción para detectar ronquidos, sin grabar nada', 'La alarma enciende la pantalla en más móviles']],
+      en: ['DEOX Sleep 1.2', ['New option to detect snoring, without recording anything', 'The alarm lights up the screen on more phones']] },
     { fecha: '2026-12-28', tipo: 'movil',
       es: ['DEOX Lector y DEOX Sleep', ['Mis dos primeras apps para Android, gratis y sin anuncios']],
       en: ['DEOX Lector and DEOX Sleep', ['My first two Android apps, free and with no ads']] },
