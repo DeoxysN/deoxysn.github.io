@@ -1,6 +1,13 @@
 {
  "ultimos": [
   {
+   "id": "k38jlhoaN2M",
+   "es": "Todo LA CABRA de JJK Phantom Parade 🐐 ¡758 MILLONES de daño al jefe de raid!",
+   "en": "Todo THE GOAT of JJK Phantom Parade 🐐 758 MILLION damage to the raid boss!",
+   "fecha": "2026-12-29T16:21:23+00:00",
+   "directo": false
+  },
+  {
    "id": "9UCFGAjBt0o",
    "es": "[JJKPP] Barrido de maldiciones verde y amarillo - Muy difícil 9/10 | Phantom Parade Global",
    "en": "[JJKPP] Green and Yellow Cursed Spirit Sweep - Very Hard 9/10 | Phantom Parade Global",
@@ -27,22 +34,15 @@
    "en": "[JJKPP] Random Edition☸️ | Satisfying",
    "fecha": "2026-12-12T20:59:30+00:00",
    "directo": false
-  },
-  {
-   "id": "jX_jSgnoYJ8",
-   "es": "[ELSWORD EU] Noticias/Eventos de Diciembre (2026)📰 | Elsword EU Predict",
-   "en": "[ELSWORD EU] December (2026) News/Events 📰 | Elsword EU Predict",
-   "fecha": "2026-11-21T14:53:20+00:00",
-   "directo": false
   }
  ],
  "juegos": {
   "jjkpp": {
-   "id": "tRf_5rrBS20",
-   "es": "🔴[JJKPP] Exorcismo conjunto DÍA 3 y Nueva Página del canal! En directo",
-   "en": "🔴[JJKPP] United Exorcism DAY 3 & My New Channel Website! LIVE",
-   "fecha": "2026-12-29T01:40:15+00:00",
-   "directo": true
+   "id": "k38jlhoaN2M",
+   "es": "Todo LA CABRA de JJK Phantom Parade 🐐 ¡758 MILLONES de daño al jefe de raid!",
+   "en": "Todo THE GOAT of JJK Phantom Parade 🐐 758 MILLION damage to the raid boss!",
+   "fecha": "2026-12-29T16:21:23+00:00",
+   "directo": false
   },
   "elsword": {
    "id": "KUbQ7cEf9KE",
