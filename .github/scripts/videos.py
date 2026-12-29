@@ -101,7 +101,7 @@ def lista_completa(lista, idioma):
                     fin[r["videoId"]] = "".join(x["text"] for x in r["title"]["runs"]); return
                 if l:
                     fin[l["contentId"]] = l["metadata"]["lockupMetadataViewModel"]["title"]["content"]; return
-                if "continuationCommand" in o: sigue.append(o["continuationCommand"]["token"])
+                if o.get("continuationCommand", {}).get("token"): sigue.append(o["continuationCommand"]["token"])
                 for x in o.values(): ver(x)
         ver(datos)
         if not sigue: break
