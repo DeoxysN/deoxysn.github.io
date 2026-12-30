@@ -132,3 +132,8 @@ nav{width:100%;margin:0;justify-content:space-between}nav a{padding:10px 11px;fo
 .hola{gap:16px;margin-bottom:32px}main{padding-top:26px}footer{padding-bottom:100px}
 .video:first-child b{font-size:17px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+.anuncio{background:var(--panel);border:1px solid var(--linea);border-left:5px solid var(--lima);border-radius:12px;padding:16px 20px;margin:0 0 28px;max-width:780px}.anuncio[hidden]{display:none}
+.anuncio small{color:var(--lima);font-weight:700}.anuncio h2{margin:4px 0 8px;font-size:21px}.anuncio ul{margin:0;padding-left:20px;color:var(--suave)}
+.intro+.anuncio{margin-top:18px}
+@media(max-width:640px){nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-around}nav a{text-align:center;padding:8px 10px;min-height:42px}}

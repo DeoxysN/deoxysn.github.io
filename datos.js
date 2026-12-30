@@ -68,7 +68,12 @@ const DATOS = {
       en: ['Stops YouTube Music from pausing by itself.', ['Works in a tab and in the sidebar', 'Made for Opera GX']] }
   ],
 
-  /* Pestaña Actualizaciones. Para añadir una, copia un bloque y ponlo el primero.
+  /* Anuncio de lo que viene. Se quita solo después del día "hasta". */
+  aviso: { hasta: '2027-01-03',
+    es: ['Actualización el 1 de enero', ['Una carpeta común para lo que guardan los programas', 'Nombres de archivo más cortos y claros', 'VidAssist encuentra solo los subtítulos que hizo SUBOBS', 'Dóblate escribe mejor los nombres en los subtítulos']],
+    en: ['Update on 1 January', ['One shared folder for everything the programs save', 'Shorter, clearer file names', 'VidAssist finds the subtitles SUBOBS made by itself', 'Dóblate spells names better in subtitles']] },
+
+  /* Pestaña Novedades. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
   actualizaciones: [
     { fecha: '2026-12-30', tipo: 'movil',
@@ -102,8 +107,8 @@ const DATOS = {
       en: ['How much do the programs cost?', 'Nothing. They are free, with no limits. If they help you and you want to support the channel, use the “Support me” button.'] },
     { es: ['Windows me saca un aviso azul al instalar', 'Windows lo muestra con programas nuevos de creadores pequeños que no pagan un certificado. Si lo has descargado desde esta web, pulsa «Más información» y luego «Ejecutar de todas formas». Si lo has sacado de otro sitio, no lo abras.'],
       en: ['Windows shows a blue warning when I install', 'Windows shows it for new programs from small creators who don’t pay for a certificate. If you downloaded it from this site, click “More info” and then “Run anyway”. If you got it anywhere else, don’t open it.'] },
-    { es: ['¿Funcionan en Mac o en el móvil?', 'Los programas son solo para Windows. Las herramientas web sí funcionan en cualquier dispositivo.'],
-      en: ['Do they work on Mac or on phones?', 'The programs are Windows only. The web tools work on any device.'] },
+    { es: ['¿Funcionan en Mac o en el móvil?', 'Los programas son solo para Windows. Para móvil hay dos apps de Android: DEOX Lector y DEOX Sleep. Las herramientas web sí funcionan en cualquier dispositivo.'],
+      en: ['Do they work on Mac or on phones?', 'The programs are Windows only. For phones there are two Android apps: DEOX Lector and DEOX Sleep. The web tools work on any device.'] },
     { es: ['¿Cómo instalo una extensión en Opera GX?', 'Descomprime el archivo en una carpeta que no vayas a borrar. Abre opera://extensions, activa el modo de desarrollador (modo autor), pulsa «Cargar descomprimida» y elige esa carpeta.'],
       en: ['How do I install an extension in Opera GX?', 'Unzip the file into a folder you won’t delete. Open opera://extensions, turn on developer mode, click “Load unpacked” and pick that folder.'] },
     { es: ['¿En qué idiomas están?', 'Los programas están en español e inglés. Las extensiones, de momento, solo en español.'],
