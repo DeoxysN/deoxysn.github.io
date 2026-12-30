@@ -55,8 +55,8 @@ const DATOS = {
       en: ['Record your screen without the hassle.', ['Small floating window that stays out of the video', 'Pause and resume whenever you like']] },
     /* Apps de Android: con "busca" la web encuentra sola el .apk en deox-descargas. Si aún no lo ha leído, usa "enlace". */
     { nombre: 'DEOX Lector', tipo: 'movil', logo: 'img/logo-deox-lector.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOX-Lector.apk', busca: 'lector.*\\.apk$',
-      es: ['Abre tus PDF y otros textos sin anuncios.', ['Sin esperas: lo abres y ya está', 'Tres botones: descargar, compartir y exportar']],
-      en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Three buttons: download, share and export']] },
+      es: ['Abre tus PDF y otros textos sin anuncios.', ['Sin esperas: lo abres y ya está', 'Guarda a mano tus archivos recientes', 'Tres botones: descargar, compartir y exportar']],
+      en: ['Opens your PDFs and other text files with no ads.', ['No waiting: open it and read', 'Keeps your recent files at hand', 'Three buttons: download, share and export']] },
     { nombre: 'DEOX Sleep', tipo: 'movil', pruebas: true, logo: 'img/logo-deox-sueno.webp', version: '', enlace: 'https://github.com/DeoxysN/deox-descargas/releases/latest/download/DEOX_SLEEP.apk', busca: '(sleep|sue).*\\.apk$',
       es: ['App de sueño porque sí.', ['Sonidos y ejercicios para dormirte', 'Mide tu noche por el movimiento del colchón', 'Detecta ronquidos, si lo activas', 'Alarma que solo vibra, para no despertar a nadie', 'Sin internet: nada sale de tu móvil']],
       en: ['A sleep app, just because.', ['Sounds and exercises to help you fall asleep', 'Tracks your night by mattress movement', 'Detects snoring, if you turn it on', 'Vibrate-only alarm that won’t wake anyone else', 'No internet: nothing leaves your phone', 'The app is in Spanish and appears as DEOX Sueño on your phone']] },
@@ -71,6 +71,9 @@ const DATOS = {
   /* Pestaña Actualizaciones. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
   actualizaciones: [
+    { fecha: '2026-12-30', tipo: 'movil',
+      es: ['DEOX Lector 1.8', ['Ya puedes volver a abrir tus archivos recientes']],
+      en: ['DEOX Lector 1.8', ['You can now reopen your recent files']] },
     { fecha: '2026-12-29', tipo: 'programa',
       es: ['SmartSoundStream 1.0', ['Primera versión pública: tu música en directo, siempre al volumen justo', 'Gratis y en español e inglés']],
       en: ['SmartSoundStream 1.0', ['First public version: your stream music, always at the right volume', 'Free, in English and Spanish']] },
