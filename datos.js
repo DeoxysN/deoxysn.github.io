@@ -70,8 +70,8 @@ const DATOS = {
 
   /* Anuncio de lo que viene. Se quita solo después del día "hasta". */
   aviso: { hasta: '2027-01-03',
-    es: ['Actualización el 1 de enero', ['Una carpeta común para lo que guardan los programas', 'Nombres de archivo más cortos y claros', 'VidAssist encuentra solo los subtítulos que hizo SUBOBS', 'Dóblate escribe mejor los nombres en los subtítulos']],
-    en: ['Update on 1 January', ['One shared folder for everything the programs save', 'Shorter, clearer file names', 'VidAssist finds the subtitles SUBOBS made by itself', 'Dóblate spells names better in subtitles']] },
+    es: ['Actualización el 1 de enero', ['Una carpeta común para lo que guardan los programas', 'Nombres de archivo más cortos y claros', 'VidAssist encuentra solo los subtítulos que hizo SUBOBS', 'Dóblate escribe mejor los nombres en los subtítulos', 'Los programas te avisarán cuando haya una versión nueva y te dirán qué trae']],
+    en: ['Update on 1 January', ['One shared folder for everything the programs save', 'Shorter, clearer file names', 'VidAssist finds the subtitles SUBOBS made by itself', 'Dóblate spells names better in subtitles', 'The programs will tell you when there’s a new version and what’s in it']] },
 
   /* Pestaña Novedades. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
