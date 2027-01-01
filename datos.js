@@ -69,13 +69,17 @@ const DATOS = {
   ],
 
   /* Anuncio de lo que viene. Se quita solo después del día "hasta". */
-  aviso: { hasta: '2027-01-03',
-    es: ['Actualización el 1 de enero', ['Una carpeta común para lo que guardan los programas', 'Nombres de archivo más cortos y claros', 'VidAssist encuentra solo los subtítulos que hizo SUBOBS', 'Dóblate escribe mejor los nombres en los subtítulos', 'Los programas te avisarán cuando haya una versión nueva y te dirán qué trae']],
-    en: ['Update on 1 January', ['One shared folder for everything the programs save', 'Shorter, clearer file names', 'VidAssist finds the subtitles SUBOBS made by itself', 'Dóblate spells names better in subtitles', 'The programs will tell you when there’s a new version and what’s in it']] },
+  aviso: null,
+  /* Ejemplo:
+  aviso: { hasta: '2027-02-03', es: ['Título', ['Punto 1', 'Punto 2']], en: ['Title', ['Point 1', 'Point 2']] },
+  */
 
   /* Pestaña Novedades. Para añadir una, copia un bloque y ponlo el primero.
      tipo: 'programa', 'movil', 'extension' o 'web'. fecha: año-mes-día. */
   actualizaciones: [
+    { fecha: '2027-01-01', tipo: 'programa',
+      es: ['SUBOBS 1.3, VidAssist 1.1, Dóblate 1.1 y DEOX recorder 1.1', ['Una carpeta común para lo que guardan los programas', 'Nombres de archivo más cortos y claros', 'VidAssist encuentra solo los subtítulos que hizo SUBOBS, y te deja elegir dónde guardar', 'Dóblate reconoce sus propios doblajes y escribe mejor los nombres en los subtítulos', 'Te avisan cuando hay una versión nueva y te dicen qué trae']],
+      en: ['SUBOBS 1.3, VidAssist 1.1, Dóblate 1.1 and DEOX recorder 1.1', ['One shared folder for everything the programs save', 'Shorter, clearer file names', 'VidAssist finds the subtitles SUBOBS made by itself, and lets you choose where to save', 'Dóblate recognises its own dubs and spells names better in subtitles', 'They tell you when there’s a new version and what’s in it']] },
     { fecha: '2026-12-30', tipo: 'movil',
       es: ['DEOX Lector 1.8', ['Ya puedes volver a abrir tus archivos recientes']],
       en: ['DEOX Lector 1.8', ['You can now reopen your recent files']] },
